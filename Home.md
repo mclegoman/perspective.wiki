@@ -1,1 +1,2 @@
-Welcome to the perspective wiki!
+Perspective is a client-side Minecraft mod developed for the Fabric and Quilt modloaders.
+It adds the ability to zoom, change and hold perspectives, shaders, have custom textures and spectator shaders for named/random entities, and take panoramic screenshots.
